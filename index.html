@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>سحر جوادی | افسانه‌ی میناب</title>
+<link href="https://fonts.googleapis.com/css2?family=Lalezar&family=Vazirmatn:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#10243f;--card:#183459;--ink:#fff6e6;--mango:#ffb52e;--rose:#ff4f7b;--sea:#2fd3c3;--chador:#6b4030}
+.light{--bg:#fff6e6;--card:#fff;--ink:#2a1b2e}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Vazirmatn,Tahoma,sans-serif;background:var(--bg);color:var(--ink);line-height:2;overflow-x:hidden;transition:.4s}
+h1,h2,h3{font-family:Lalezar,Tahoma;font-weight:400;line-height:1.5}
+h1{font-size:clamp(3rem,11vw,7rem)}h2{font-size:2.5rem;color:var(--mango);margin-bottom:20px}
+nav{position:sticky;top:0;z-index:5;display:flex;gap:6px;padding:10px;overflow-x:auto;background:var(--card);box-shadow:0 5px 25px #0004}
+nav a,button{font:inherit;color:var(--ink);text-decoration:none;white-space:nowrap;padding:4px 14px;border-radius:30px;border:2px solid transparent;background:none;cursor:pointer}
+nav a.on{background:var(--rose);color:#fff}
+button.main{background:var(--mango);color:#2a1b2e;font-weight:700;margin:8px 0}
+main{max-width:950px;margin:auto;padding:30px 18px;position:relative}
+section{display:none}section.on{display:block;animation:in .7s}
+@keyframes in{from{opacity:0;transform:scale(.94);filter:blur(8px)}}
+.hero{display:flex;flex-wrap:wrap;gap:35px;align-items:center;justify-content:center;text-align:center}
+.arch{width:270px;height:360px;border-radius:200px 200px 25px 25px;border:6px solid var(--mango);outline:3px dashed var(--rose);outline-offset:10px;overflow:hidden;animation:float 5s ease-in-out infinite}
+@keyframes float{50%{transform:translateY(-14px) rotate(1.5deg)}}
+.ph{width:100%;height:100%;display:grid;place-items:center;font-size:5rem;background:linear-gradient(160deg,var(--chador),var(--rose),var(--mango));cursor:pointer;background-size:cover;background-position:center}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:18px}
+.card{background:var(--card);padding:20px;border-radius:25px 6px;box-shadow:0 10px 25px #0003;transition:.35s;text-align:center}
+.card:hover{transform:translateY(-8px) rotate(-1deg)}
+.card .big{font-size:3.5rem}
+.line{border-right:5px dotted var(--sea);padding-right:22px}
+.line .card{margin-bottom:22px;text-align:right}
+.gal .ph{height:260px;border-radius:120px 120px 15px 15px}
+.bar{height:14px;background:#8884;border-radius:9px;overflow:hidden;margin-bottom:14px}
+.bar i{display:block;height:100%;background:linear-gradient(90deg,var(--sea),var(--mango));animation:grow 1.6s}
+@keyframes grow{from{width:0}}
+input{font:inherit;width:100%;padding:10px 16px;border-radius:20px;border:2px solid var(--sea);background:var(--card);color:var(--ink)}
+.fall{position:fixed;top:-40px;z-index:9;pointer-events:none;animation:fall 3.5s linear forwards}
+@keyframes fall{to{transform:translateY(110vh) rotate(500deg)}}
+#curtain{position:fixed;inset:0;z-index:20;background:repeating-linear-gradient(90deg,#6b4030 0 40px,#543024 40px 80px);display:grid;place-items:center;color:#fff;transition:1.2s}
+#curtain.open{transform:translateY(-105%)}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<div id="curtain"><div style="text-align:center"><h2>پرده‌ی چادر قهوه‌ای</h2><button class="main" onclick="curtain.classList.add('open');rain()">بزن کنار ✨</button></div></div>
+<nav>
+<a href="#home">خانه</a><a href="#story">داستان زندگی</a><a href="#family">خانواده</a><a href="#gallery">گالری</a><a href="#fun">سرگرمی</a><a href="#wish">یادگاری</a>
+<button onclick="document.body.classList.toggle('light')" aria-label="تغییر تم">🌓</button>
+</nav>
+<main>
+<section id="home">
+ <div class="hero">
+  <div class="arch"><div class="ph" data-img="sahar.jpg">👸</div></div>
+  <div><h1>سحر جوادی</h1><h3 id="type" style="color:var(--sea)"></h3>
+  <p>دختر مینابی، ملکه‌ی قر، مادر سه‌قلوی ماجراها<br>(سه‌قلو که نه، سه تا!)</p>
+  <a href="#story"><button class="main">قصه رو بخون</button></a></div>
+ </div>
+ <div class="grid" style="margin-top:45px">
+  <div class="card"><h2 id="age">۰</h2>سال دلبری</div>
+  <div class="card"><h2 id="days">۰</h2>روز زندگی پرماجرا</div>
+  <div class="card"><h2 id="next">۰</h2>روز مونده تا تولد بعدی 🎂</div>
+ </div>
+</section>
+
+<section id="story"><h2>داستان زندگی</h2><div class="line">
+ <div class="card"><h3>🌴 ۱۰ بهمن ۱۳۶۸: طلوع ستاره</h3>تو میناب، شهر نخل و انبه و پنج‌شنبه‌بازار، دختری به دنیا اومد که از همون اول معلوم بود آروم‌بشین نیست. غلامعباس و معصومه اسمشو گذاشتن سحر؛ چون با اومدنش خونه روشن شد.</div>
+ <div class="card"><h3>🔮 رویای دعانویسی</h3>سحر می‌خواست دعانویس بشه. کاغذ و زعفرون آماده بود، فقط مشتری کم داشت. ولی سرنوشت گفت: «تو خودت طلسمی، دعا می‌خوای چیکار؟»</div>
+ <div class="card"><h3>💃 عملیات قرِ سرنوشت‌ساز</h3>با چادر قهوه‌ای معروفش ظاهر شد، یه قر داد و تمام! دل آقای داماد همون‌جا رفت و هنوزم برنگشته. کارشناسان میگن قوی‌ترین دعای عمرش همین بود.</div>
+ <div class="card"><h3>👨‍👩‍👧‍👦 امروز: فرمانده‌ی خونه</h3>حالا مادر کیان، کیانا و دیاناست و با یه نگاه کل خونه رو مدیریت می‌کنه.</div>
+</div></section>
+
+<section id="family"><h2>خانواده‌ی سلطنتی</h2>
+<div class="grid">
+ <div class="card"><div class="big">👨🏽</div><h3>غلامعباس</h3>بابای سحر، ستون خونه</div>
+ <div class="card"><div class="big">👵🏽</div><h3>معصومه</h3>مامان سحر، منبع مهر و غذای خوشمزه</div>
+ <div class="card" style="border:4px solid var(--mango)"><div class="big">🏆</div><h3>کیان</h3>بهترین فرزند! تنها نیروی کار خونه<div class="bar"><i style="width:100%"></i></div></div>
+ <div class="card"><div class="big">🍟</div><h3>کیانا</h3>عضو رسمی باشگاه مفت‌خورها<div class="bar"><i style="width:8%"></i></div></div>
+ <div class="card"><div class="big">🛋️</div><h3>دیانا</h3>معاون باشگاه، متخصص استراحت<div class="bar"><i style="width:5%"></i></div></div>
+</div><p>نوار زیر اسم بچه‌ها: میزان کار تو خونه 📊</p></section>
+
+<section id="gallery"><h2>گالری خاطرات</h2><p>روی هر قاب بزن و عکس انتخاب کن.</p>
+<div class="grid gal">
+ <div class="ph" data-img="photo1.jpg">📸</div><div class="ph" data-img="photo2.jpg">🌊</div><div class="ph" data-img="photo3.jpg">🥭</div>
+ <div class="ph" data-img="photo4.jpg">💍</div><div class="ph" data-img="photo5.jpg">👶</div><div class="ph" data-img="photo6.jpg">🎉</div>
+</div></section>
+
+<section id="fun"><h2>سرگرمی</h2><div class="grid">
+ <div class="card"><h3>🔮 دعانویسی سحر</h3><p id="fal">نیتت رو بگیر...</p><button class="main" onclick="fal.textContent=pick(F)">طلسم بنویس</button></div>
+ <div class="card"><h3>💃 دکمه‌ی قر</h3><div class="big" id="dance">💃</div><button class="main" onclick="gher()">قر بده</button></div>
+ <div class="card"><h3>❓ مسابقه</h3><p>بهترین بچه‌ی سحر کیه؟</p><button onclick="ans(0)">کیانا</button><button onclick="ans(1)">کیان</button><button onclick="ans(0)">دیانا</button><p id="res" aria-live="polite"></p></div>
+</div></section>
+
+<section id="wish"><h2>دفتر یادگاری</h2>
+<input id="msg" placeholder="یه پیام قشنگ برای سحر بنویس">
+<button class="main" onclick="add()">ثبت یادگاری</button>
+<div id="list" class="grid"></div></section>
+</main>
+<input type="file" id="file" accept="image/*" hidden>
+
+<script>
+const $=s=>document.querySelectorAll(s);
+const fa=n=>n.toLocaleString('fa-IR',{useGrouping:false});
+const pick=a=>a[Math.random()*a.length|0];
+const F=['امروز یکی ظرفا رو می‌شوره... احتمالاً کیان 😅','یه پول قلمبه تو راهه 💰','قر امشبت کارسازه 💃','کیانا و دیانا بالاخره کار می‌کنن (این یکی معجزه می‌خواد)','مهمون داری، چایی دم کن ☕'];
+function page(){const id=location.hash.slice(1)||'home';
+ $('section').forEach(s=>s.classList.toggle('on',s.id===id));
+ $('nav a').forEach(a=>a.classList.toggle('on',a.hash==='#'+id));scrollTo(0,0)}
+addEventListener('hashchange',page);page();
+
+// سن و تولد
+const birth=new Date(1990,0,30),now=new Date(),today=new Date(now.getFullYear(),now.getMonth(),now.getDate());
+const pf=new Intl.DateTimeFormat('en-US-u-ca-persian',{month:'numeric',day:'numeric'});
+let d=new Date(today),left=0;
+while(pf.format(d)!=='11/10'&&left<370){d.setDate(d.getDate()+1);left++}
+const py=x=>parseInt(new Intl.DateTimeFormat('en-US-u-ca-persian',{year:'numeric'}).format(x));
+document.getElementById('age').textContent=fa(py(d)-1368-(left?1:0));
+document.getElementById('days').textContent=fa(Math.floor((today-birth)/864e5));
+document.getElementById('next').textContent=left?fa(left):'امروزه!';
+
+// افکت بارش
+function rain(){for(let k=0;k<35;k++){const e=document.createElement('span');e.className='fall';e.textContent=pick(['🌸','🥭','✨','💖','🌴']);
+ e.style.left=Math.random()*100+'vw';e.style.animationDelay=Math.random()*1.5+'s';document.body.append(e);setTimeout(()=>e.remove(),5500)}}
+function gher(){dance.animate([{transform:'rotate(-35deg)'},{transform:'rotate(35deg) scale(1.4)'},{transform:'rotate(-35deg)'}],{duration:450,iterations:5});rain()}
+function ans(ok){res.textContent=ok?'آفرین! درست گفتی 🏆':'نه بابا! اون که مفت‌خوره 😂';if(ok)rain()}
+function add(){const v=msg.value.trim();if(!v)return;const e=document.createElement('div');e.className='card';e.textContent='💌 '+v;list.prepend(e);msg.value='';rain()}
+
+// عکس‌ها
+let box;
+function show(el,src){el.style.backgroundImage=`url("${src}")`;el.textContent=''}
+$('.ph').forEach(el=>{const im=new Image();im.onload=()=>show(el,im.src);im.src=el.dataset.img;
+ el.onclick=()=>{box=el;file.click()}});
+file.onchange=()=>{if(file.files[0])show(box,URL.createObjectURL(file.files[0]));file.value=''};
+
+// تایپ متن
+const T=['متولد ۱۰ بهمن ۱۳۶۸','اهل میناب 🌴','دعانویسِ بازنشسته‌ی هیچ‌وقت‌شاغل‌نشده','استاد قر با چادر قهوه‌ای'];
+const typeEl=document.getElementById('type');
+let i=0,c=0,dir=1;
+(function type(){typeEl.textContent=T[i].slice(0,c);c+=dir;let w=80;
+ if(c>T[i].length){dir=-1;w=1500}if(c<0){dir=1;c=0;i=(i+1)%T.length}setTimeout(type,w)})();
+</script>
+</body>
+</html>
